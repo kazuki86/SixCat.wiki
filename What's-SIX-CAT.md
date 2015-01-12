@@ -1,6 +1,6 @@
 ABOUT SIX CAT
 
-滑舌が問題。
+滑舌の問題。
 
 【六色ハット】
 http://www.lifehacker.jp/2013/06/130622sixhats.html
